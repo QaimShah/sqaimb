@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils';
 import { Github, Linkedin, Twitter } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'SQRA - I build systems that think.',
+  title: 'SQAIMB - I build systems that think.',
   description:
     'I help you materialise solutions, from ideation to launch, in weeks not months.',
 };

@@ -10,7 +10,7 @@ export default function Footer() {
         <FadeIn>
           <div className="flex h-20 items-center justify-center md:justify-between">
             <p className="text-center text-sm text-muted-foreground">
-              &copy; {currentYear} SQRA. All Rights Reserved.
+              &copy; {currentYear} SQAIMB. All Rights Reserved.
             </p>
             <div className="hidden md:flex items-center gap-4">
               <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors"><Github size={20} /></a>
