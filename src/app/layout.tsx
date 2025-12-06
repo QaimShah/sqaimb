@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
+import { Github, Linkedin, Twitter } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Syed Raza Bukhari - AI Automation Architect',
+  title: 'SQRA - I build systems that think.',
   description:
-    'Syed Raza Bukhari is a technology-focused problem solver specializing in AI-powered automation, intelligent agents, and modern web systems.',
+    'I help you materialise solutions, from ideation to launch, in weeks not months.',
 };
 
 export default function RootLayout({
@@ -35,6 +36,12 @@ export default function RootLayout({
       >
         {children}
         <Toaster />
+        <div className="fixed bottom-0 left-4 hidden md:flex flex-col items-center gap-4">
+          <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors"><Github size={20} /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors"><Linkedin size={20} /></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors"><Twitter size={20} /></a>
+          <div className="w-px h-24 bg-muted-foreground"></div>
+        </div>
       </body>
     </html>
   );

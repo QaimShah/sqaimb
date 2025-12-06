@@ -8,8 +8,8 @@ import { Menu } from 'lucide-react';
 
 const NAV_ITEMS = [
   { href: '#about', label: 'About' },
-  { href: '#expertise', label: 'Expertise' },
   { href: '#work', label: 'Work' },
+  { href: '#philosophy', label: 'Ethos' },
   { href: '#contact', label: 'Contact' },
 ];
 
@@ -28,7 +28,7 @@ export default function Header() {
   const NavLinks = ({ isMobile = false }: { isMobile?: boolean }) => (
     <nav
       className={cn(
-        'flex items-center gap-2',
+        'flex items-center gap-4',
         isMobile && 'flex-col items-start gap-4'
       )}
     >
@@ -58,11 +58,14 @@ export default function Header() {
       )}
     >
       <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#" className="font-headline text-xl font-bold">
-          Syed Raza Bukhari
+        <a href="#" className="font-headline text-2xl font-bold tracking-widest">
+          SQRA
         </a>
-        <div className="hidden md:block">
+        <div className="hidden md:flex items-center gap-6">
           <NavLinks />
+          <Button asChild>
+            <a href="#contact">GET IN TOUCH</a>
+          </Button>
         </div>
         <div className="md:hidden">
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
@@ -73,8 +76,11 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-[80vw]">
-              <div className="flex flex-col pt-12">
+              <div className="flex flex-col pt-12 gap-6">
                 <NavLinks isMobile />
+                <Button asChild size="lg">
+                  <a href="#contact" onClick={() => setSheetOpen(false)}>GET IN TOUCH</a>
+                </Button>
               </div>
             </SheetContent>
           </Sheet>

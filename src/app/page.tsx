@@ -7,7 +7,7 @@ import ServicesSection from '@/components/sections/services';
 import PortfolioSection from '@/components/sections/portfolio';
 import PhilosophySection from '@/components/sections/philosophy';
 import ContactSection from '@/components/sections/contact';
-import AiAgentShowcaseSection from '@/components/sections/ai-agent-showcase';
+
 
 export default function Home() {
   return (
@@ -17,7 +17,6 @@ export default function Home() {
         <HeroSection />
         <AboutSection />
         <ExpertiseSection />
-        <AiAgentShowcaseSection />
         <ServicesSection />
         <PortfolioSection />
         <PhilosophySection />

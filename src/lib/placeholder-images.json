@@ -2,31 +2,45 @@
   "placeholderImages": [
     {
       "id": "project-1",
-      "title": "AI Lead Qualifier",
+      "title": "AI-Powered Lead Management System",
       "description": "An intelligent agent that engages website visitors, qualifies leads in real-time, and syncs data to CRM, boosting sales pipeline efficiency by 45%.",
       "imageUrl": "https://images.unsplash.com/photo-1744986014553-e5e866de814b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGNpcmN1aXR8ZW58MHx8fHwxNzY0OTI1MTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract circuit"
     },
     {
       "id": "project-2",
-      "title": "Automated Customer Support",
+      "title": "Data Visualization System",
       "description": "A custom AI chatbot that resolves over 70% of customer inquiries instantly, reducing support tickets and improving user satisfaction.",
       "imageUrl": "https://images.unsplash.com/photo-1762279388956-1c098163a2a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnbG93aW5nJTIwZGF0YXxlbnwwfHx8fDE3NjQ5MjM2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "glowing data"
     },
     {
       "id": "project-3",
-      "title": "Workflow Automation System",
+      "title": "Security Dashboard",
       "description": "A full-stack solution that automates internal business processes, from invoicing to reporting, saving hundreds of manual hours per month.",
       "imageUrl": "https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwbmV0d29ya3xlbnwwfHx8fDE3NjQ5MjA0OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "digital network"
     },
     {
       "id": "project-4",
-      "title": "Intelligent Voice Agent",
+      "title": "AI Powered E-commerce",
       "description": "A conversational voice AI for a virtual call center that handles appointment bookings and FAQs, operating 24/7 with human-like interaction.",
       "imageUrl": "https://images.unsplash.com/photo-1739056352870-17df21abfab8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb3VuZCUyMHdhdmV8ZW58MHx8fHwxNzY0OTI5NjY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "sound wave"
+    },
+    {
+      "id": "project-5",
+      "title": "SaaS Analytics Platform",
+      "description": "A conversational voice AI for a virtual call center that handles appointment bookings and FAQs, operating 24/7 with human-like interaction.",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "analytics dashboard"
+    },
+    {
+      "id": "project-6",
+      "title": "Full Stack Web App",
+      "description": "A conversational voice AI for a virtual call center that handles appointment bookings and FAQs, operating 24/7 with human-like interaction.",
+      "imageUrl": "https://images.unsplash.com/photo-1542744095-291d1f67b221?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "modern office"
     }
   ]
 }

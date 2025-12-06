@@ -1,7 +1,8 @@
-import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { placeholderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { FadeIn } from '../fade-in';
+import { Button } from '../ui/button';
+import { ExternalLink } from 'lucide-react';
 
 export default function PortfolioSection() {
   return (
@@ -9,8 +10,9 @@ export default function PortfolioSection() {
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <FadeIn>
-            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              My Work
+            <div className="text-sm font-bold uppercase tracking-widest text-primary">03/ WORK</div>
+            <h2 className="mt-4 font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Selected work
             </h2>
           </FadeIn>
           <FadeIn delay={200}>
@@ -20,31 +22,26 @@ export default function PortfolioSection() {
             </p>
           </FadeIn>
         </div>
-        <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-2">
-          {PlaceHolderImages.map((project, index) => (
+        <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+          {placeholderImages.slice(0, 3).map((project, index) => (
             <FadeIn key={project.id} delay={index * 200}>
-              <Card className="group relative overflow-hidden rounded-lg bg-card/50 transition-all hover:bg-card">
-                <CardContent className="p-0">
-                  <div className="relative aspect-[3/2] w-full">
-                    <Image
-                      src={project.imageUrl}
-                      alt={project.title || ''}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                      data-ai-hint={project.imageHint}
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
-                  </div>
-                  <div className="absolute inset-0 flex flex-col justify-end p-6">
-                    <h3 className="font-headline text-xl font-bold text-white">
+              <Card className="group flex h-full flex-col overflow-hidden rounded-lg border-border/80 bg-card/50 transition-all hover:border-primary/50 hover:bg-card">
+                <CardContent className="flex-grow p-6">
+                    <h3 className="font-headline text-xl font-bold text-foreground">
                       {project.title}
                     </h3>
-                    <p className="mt-2 text-white/80 transition-all duration-300 sm:max-h-0 sm:opacity-0 sm:group-hover:max-h-40 sm:group-hover:opacity-100">
+                    <p className="mt-2 text-muted-foreground line-clamp-3">
                       {project.description}
                     </p>
-                  </div>
                 </CardContent>
+                <div className="p-6 pt-0">
+                  <Button variant="outline" className="w-full" asChild>
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                      View Project
+                      <ExternalLink className="ml-2 h-4 w-4" />
+                    </a>
+                  </Button>
+                </div>
               </Card>
             </FadeIn>
           ))}
