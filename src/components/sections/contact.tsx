@@ -31,7 +31,7 @@ export default function ContactSection() {
               className="w-full"
               asChild
             >
-              <a href="mailto:syedqaim.bukhari@gmail.com">GET IN TOUCH</a>
+              <a href="https://api.whatsapp.com/send?phone=923016172555&text=Hi%20sqaimb%2C%20I%20want%20to%20discuss%20something%20with%20you." target="_blank" rel="noopener noreferrer">GET IN TOUCH</a>
             </Button>
             <div className="mt-8 flex justify-center gap-6 md:hidden">
               <a href="#" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors"><Github size={24} /></a>

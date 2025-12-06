@@ -64,7 +64,7 @@ export default function Header() {
         <div className="hidden md:flex items-center gap-6">
           <NavLinks />
           <Button asChild>
-            <a href="#contact">GET IN TOUCH</a>
+            <a href="https://api.whatsapp.com/send?phone=923016172555&text=Hi%20sqaimb%2C%20I%20want%20to%20discuss%20something%20with%20you." target="_blank" rel="noopener noreferrer">GET IN TOUCH</a>
           </Button>
         </div>
         <div className="md:hidden">
@@ -79,7 +79,7 @@ export default function Header() {
               <div className="flex flex-col pt-12 gap-6">
                 <NavLinks isMobile />
                 <Button asChild size="lg">
-                  <a href="#contact" onClick={() => setSheetOpen(false)}>GET IN TOUCH</a>
+                  <a href="https://api.whatsapp.com/send?phone=923016172555&text=Hi%20sqaimb%2C%20I%20want%20to%20discuss%20something%20with%20you." target="_blank" rel="noopener noreferrer" onClick={() => setSheetOpen(false)}>GET IN TOUCH</a>
                 </Button>
               </div>
             </SheetContent>

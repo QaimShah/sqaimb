@@ -25,7 +25,7 @@ export default function HeroSection() {
         <FadeIn delay={400}>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Button asChild size="lg">
-              <a href="#contact">Get in touch</a>
+              <a href="https://api.whatsapp.com/send?phone=923016172555&text=Hi%20sqaimb%2C%20I%20want%20to%20discuss%20something%20with%20you." target="_blank" rel="noopener noreferrer">Get in touch</a>
             </Button>
             <Button
               asChild
