@@ -3,6 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 import { Github, Linkedin, Twitter } from 'lucide-react';
+import FloatingBubbles from '@/components/ui/floating-bubbles';
 
 export const metadata: Metadata = {
   title: 'SQAIMB - I build systems that think.',
@@ -34,6 +35,7 @@ export default function RootLayout({
           'font-body antialiased'
         )}
       >
+        <FloatingBubbles />
         {children}
         <Toaster />
         <div className="fixed bottom-0 left-4 hidden md:flex flex-col items-center gap-4">
