@@ -11,7 +11,6 @@ export default function HeroSection() {
       <div className="animated-gradient-background absolute inset-0 -z-10" />
       <div className="container mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
         <FadeIn>
-            <div className="text-sm font-bold uppercase tracking-widest text-primary">Syed Qaim Hussain Raza</div>
             <h1 className="font-headline mt-4 text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
                 I build systems
                 <br />
